@@ -1,0 +1,10 @@
+numpy
+scipy
+soundfile
+sounddevice
+librosa
+mido
+matplotlib
+rich
+pydub
+audioread
